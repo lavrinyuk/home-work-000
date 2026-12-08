@@ -1,0 +1,6 @@
+@Shop.Menu_HostAddress = http://localhost:5131
+
+GET {{Shop.Menu_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
